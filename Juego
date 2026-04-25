@@ -1,0 +1,27 @@
+import java.util.Scanner;
+public class JuegoNum{
+    public static void main(String[] args) {
+    Scanner leer = new Scanner(System.in);
+         String palabra;
+        
+         System.out.println("Ingresa tu palabra: ");
+         palabra = leer.nextLine();
+         
+        String original = palabra;
+        String invertida = ""; // Cadena vacía para salir palabra invertida.
+
+        // Bucle for que recorre la cadena original desde el último carácter al primer caracter
+        // Indices de la cadena (String) van de 0 a longitud-1
+        // Empieza en el último índice: original.length() - 1
+        // Continua mientras el índice sea mayor o igual a 0
+        // Decrementa el índice en cada paso: i--
+        for (int i = original.length()-1; i >= 0; i--) {
+            // Añadimos ese carácter al final de la cadena "invertida".
+            invertida = invertida + original.charAt(i); // invertida += original.charAt(i);
+        }
+        System.out.println("Cadena original: " + original);
+        System.out.println("Cadena invertida: " + invertida); // Salida: palabra al revés xd
+    }
+}
+//Y se preguntarán ¿Y esto en q me sirve? pues nada más a repasar el ciclo for y divertirse un rato
+
